@@ -1,9 +1,10 @@
-\documentclass{article}
-\usepackage{graphicx}
-\usepackage{float}
 
-\title{Computer Hardware and Its Components}
-\author{Maheen Fatima}
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{tikz}
+
+\title{The Importance of Time Management}
+\author{kashmyal}
 \date{\today}
 
 \begin{document}
@@ -11,59 +12,86 @@
 \maketitle
 
 \section{Introduction}
-Computer hardware includes the physical parts of a computer,
-such as the keyboard, mouse, and monitor.
 
-\section{Bullets (Unordered List)}
+Time management means using time wisely.
+It helps students complete their work on time
+and manage their daily activities.
+
+\section{Benefits of Time Management}
+
+Some benefits of time management are:
+
 \begin{itemize}
-    \item Keyboard
-    \item Mouse
-    \item Monitor
-    \item Printer
+\item Helps complete assignments on time.
+\item Improves study habits.
+\item Reduces unnecessary delays.
+\item Provides time for other activities.
 \end{itemize}
 
-\section{Numbering (Ordered List)}
+\section{Daily Study Routine}
+
+Students can follow these simple steps:
+
 \begin{enumerate}
-    \item Turn on the computer.
-    \item Open the application.
-    \item Complete your work.
-    \item Save the file.
+\item Make a list of daily tasks.
+\item Set time for each subject.
+\item Complete important tasks first.
+\item Revise the work at the end.
 \end{enumerate}
 
-\section{Table}
-\begin{table}[H]
-\centering
-\begin{tabular}{|l|l|}
+\section{Daily Time Table}
+
+\begin{center}
+\begin{tabular}{|c|c|}
 \hline
-\textbf{Device} & \textbf{Type} \\ \hline
-Keyboard & Input \\ \hline
-Mouse & Input \\ \hline
-Monitor & Output \\ \hline
-Printer & Output \\ \hline
+\textbf{Activity} & \textbf{Time} \\
+\hline
+Study & 2 Hours \\
+\hline
+Assignments & 1 Hour \\
+\hline
+Break & 30 Minutes \\
+\hline
+Revision & 1 Hour \\
+\hline
 \end{tabular}
-\caption{Computer Hardware Devices}
-\end{table}
+\end{center}
 
 \section{Figure}
-\begin{figure}[H]
+
+\begin{figure}[h]
 \centering
-\includegraphics[width=0.5\textwidth]{computer.png}
-\caption{Computer System}
-\label{fig:computer}
+
+\begin{tikzpicture}
+\node[draw, fill=gray!15, rounded corners] (a) at (0,0) {Plan Your Day};
+\node[draw, fill=gray!15, rounded corners] (b) at (0,-1.3) {Manage Your Time};
+\node[draw, fill=gray!15, rounded corners] (c) at (0,-2.6) {Complete Your Tasks};
+\node[draw, fill=gray!15, rounded corners] (d) at (0,-3.9) {Achieve Your Goals};
+
+\draw[->, thick, gray] (a) -- (b);
+\draw[->, thick, gray] (b) -- (c);
+\draw[->, thick, gray] (c) -- (d);
+
+\end{tikzpicture}
+
+\caption{Flowchart of Effective Time Management}
 \end{figure}
 
 \section{Conclusion}
-Understanding these components helps us use a computer better.
-Computer hardware plays an important role in performing
-input, processing, and output operations.
+
+Time management is an important skill for students.
+A good routine helps students stay organized
+and complete their work on time.
+
+\section{References}
 
 \begin{thebibliography}{9}
-\bibitem{hardware}
-Encyclopaedia Britannica,
-\textit{Computer}.
 
-\bibitem{computer}
-Computer Fundamentals, Lecture Notes.
+\bibitem{time}
+Brian Tracy,
+\textit{Eat That Frog!},
+Berrett-Koehler Publishers, 2001.
+
 \end{thebibliography}
 
 \end{document}
