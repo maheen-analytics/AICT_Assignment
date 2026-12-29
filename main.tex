@@ -1,59 +1,184 @@
-\documentclass{article}
-\usepackage{graphicx}
 
-\title{Types of Computer Networks - AICT Lab Task}
-\author{Arisha Imran}
-\date{\today}
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{array}
+\usepackage{hyperref}
+
+% Page Settings
+\geometry{margin=1in}
+\onehalfspacing
+
+% Two-way Reference Links
+\DeclareRobustCommand{\BackLinkIBM}{\hyperlink{cite-ibm}{1}}
+\DeclareRobustCommand{\BackLinkGoogle}{\hyperlink{cite-google}{2}}
+\DeclareRobustCommand{\BackLinkStanford}{\hyperlink{cite-stanford}{3}}
+
+% Document Information
+\title{\textbf{Artificial Intelligence and Its Applications}}
+\author{Farza Chaudhary}
+\date{December 2026}
 
 \begin{document}
 
+% Title
 \maketitle
 
+% Introduction
 \section{Introduction}
-A computer network connects two or more devices to share data and resources. As noted in standard AICT material \cite{aict_ref}, networks vary by size and coverage area.
 
-\section{Key Network Concepts}
-\subsection{Common Benefits}
+Artificial Intelligence (AI) is one of the most
+important technologies in the modern world.
+It enables computers and machines to perform
+tasks that normally require human intelligence.
+
+\hypertarget{cite-ibm}{}
+\hypertarget{cite-google}{}
+\cite{ibm,google}
+
+AI is used in education, healthcare, business,
+transportation, and many other fields
+\cite{ibm,google}.
+
+% Definition
+\section{What is Artificial Intelligence?}
+
+Artificial Intelligence is a branch of computer
+science that focuses on creating intelligent
+machines capable of learning, problem-solving,
+and decision-making.
+
+\hypertarget{cite-stanford}{}
+\cite{ibm,stanford}
+
+% Bullets
+\section{Main Features of AI}
+
+The important features of Artificial Intelligence are
+discussed in AI research and applications
+\cite{ibm}:
+
 \begin{itemize}
-    \item File and printer sharing
-    \item Shared internet connection
-    \item Centralized data backup
+    \item Machine Learning
+    \item Problem Solving
+    \item Natural Language Processing
+    \item Decision Making
+    \item Data Analysis
 \end{itemize}
 
-\subsection{Setup Steps}
+% Numbering
+\section{Applications of Artificial Intelligence}
+
+Some major applications of AI are
+\cite{ibm,google}:
+
 \begin{enumerate}
-    \item Connect devices via Ethernet or Wi-Fi
-    \item Configure IP addresses
-    \item Test connectivity
+    \item Healthcare: AI helps doctors analyze
+    medical information.
+
+    \item Education: AI supports personalized
+    learning and online education.
+
+    \item Transportation: AI helps in traffic
+    management and route planning.
+
+    \item Business: AI helps companies understand
+    customer behavior.
 \end{enumerate}
 
-\section{Network Comparison}
-\begin{table}[h!]
-    \centering
-    \caption{Comparison of Basic Network Types}
-    \label{tab:net_comp}
-    \begin{tabular}{|l|l|l|}
-        \hline
-        \textbf{Type} & \textbf{Coverage} & \textbf{Typical Use} \\ \hline
-        LAN & Small area / building & Home or lab network \\ \hline
-        MAN & City & Campus or city-wide link \\ \hline
-        WAN & Country / global & The Internet \\ \hline
-    \end{tabular}
+% Table
+\section{AI Applications Table}
+
+The following table shows different fields
+where Artificial Intelligence is used
+\cite{ibm,google}.
+
+\begin{table}[h]
+\centering
+\caption{Applications of Artificial Intelligence}
+
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Field} & \textbf{Application} & \textbf{Benefit} \\
+\hline
+Healthcare & Medical Analysis & Better Diagnosis \\
+\hline
+Education & Online Learning & Easy Learning \\
+\hline
+Business & Data Analysis & Better Decisions \\
+\hline
+Transport & Traffic Control & Time Saving \\
+\hline
+\end{tabular}
+
 \end{table}
 
-\section{Network Diagram}
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=0.55\textwidth]{network.png}
-    \caption{Basic Computer Network Layout}
-    \label{fig:net_diag}
+% Figure
+\section{Figure}
+
+The following figure represents Artificial Intelligence.
+
+\begin{figure}[h]
+\centering
+
+\includegraphics[width=0.75\textwidth]{AI pic.png}
+
+\caption{Artificial Intelligence}
+\label{fig:ai}
+
 \end{figure}
 
-Table \ref{tab:net_comp} and Figure \ref{fig:net_diag} summarize how different networks are structured.
+As shown in Figure~\ref{fig:ai},
+AI uses connected technologies to perform
+intelligent tasks.
+
+% Advantages
+\section{Advantages of AI}
+
+The major advantages of AI include
+\cite{ibm,google}:
+
+\begin{itemize}
+    \item Reduces repetitive work.
+    \item Saves time and effort.
+    \item Improves productivity.
+    \item Helps in decision-making.
+\end{itemize}
+
+% Conclusion
+\section{Conclusion}
+
+Artificial Intelligence is transforming
+the modern world. It makes many tasks
+easier, faster, and more efficient
+\cite{ibm,google}.
+
+AI has many applications in different
+industries and will continue to play
+an important role in future technology
+\cite{stanford}.
+
+% References
+\section{References}
 
 \begin{thebibliography}{9}
-\bibitem{aict_ref}
-AICT Course Notes, \textit{Fundamentals of Computer Networks}, 2026.
+
+\bibitem[\BackLinkIBM]{ibm}
+IBM, Artificial Intelligence.
+\url{https://www.ibm.com/think/topics/artificial-intelligence}
+
+\bibitem[\BackLinkGoogle]{google}
+Google Cloud, What is Artificial Intelligence?
+\url{https://cloud.google.com/learn/what-is-artificial-intelligence}
+
+\bibitem[\BackLinkStanford]{stanford}
+Stanford University, Artificial Intelligence.
+\url{https://ai.stanford.edu/}
+
 \end{thebibliography}
 
 \end{document}
